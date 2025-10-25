@@ -1,0 +1,7 @@
+{
+  "scripts": {
+    "start-astrology-api": "cd api && python main.py",
+    "install-astrology-api": "cd api && pip install -r requirements.txt",
+    "dev-full": "npm run dev & npm run start-astrology-api"
+  }
+}
